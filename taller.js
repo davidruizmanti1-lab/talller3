@@ -1,7 +1,11 @@
 let tareas = [];
 let continuar = true;
 while (continuar) {
+<<<<<<< HEAD
     let opcion = prompt("\n1.Crear\n2.Filtrado\n3.Ver todas\n4.Marcar completada\n5.Salir");
+=======
+    let opcion = prompt("\n1.Crear\n2.convertir\n3.Ver todas\n4.Marcar completada\n5.Salir");
+>>>>>>> a6ce4fd8e047a163c04aff190abd525f65fa336f
     if (opcion == "1") {
         let titulo = prompt("Título:");
         let desc = prompt("Descripción:");
